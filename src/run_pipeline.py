@@ -3,6 +3,10 @@ Run any combination of the three reports from a single chat log.
 
 All three read the same original_input.txt:
 
+    Optional step 0 (--screenshots / --clipboard)
+        trade screenshots
+            --(screenshot_to_input.py + Claude)-->  original_input.txt
+
     Shared prep (needed by the recap and OI/volume reports)
         original_input.txt
             --(template.py)-->          template.txt
@@ -29,6 +33,8 @@ Usage:
     python run_pipeline.py --reports flex --date 7/24/2026
     python run_pipeline.py --from-excel       # numbers.xlsx instead of Bloomberg
     python run_pipeline.py --input ../data/other_input.txt
+    python run_pipeline.py --screenshots ../data/screenshots/ --reports recap
+    python run_pipeline.py --clipboard --reports recap
 """
 import argparse
 import os
@@ -48,6 +54,7 @@ import generate_recap_input_txt
 import generate_final_output
 import generate_trade_recap
 import occ_flex
+import screenshot_to_input
 
 INPUT_FILE = '../data/original_input.txt'
 TEMPLATE_FILE = '../data/template.txt'
@@ -194,11 +201,40 @@ def run_flex(input_file, trade_date, step):
     return step + 1
 
 
-def run(input_file=INPUT_FILE, from_excel=False, reports=None, trade_date=None):
+def run_screenshots(input_file, screenshots, clipboard, append, step):
+    """Step 0: transcribe screenshots with Claude into the chat log."""
+    _banner(step, "Transcribe screenshots (Claude) -> "
+                  + os.path.basename(input_file))
+    screenshot_to_input.run(screenshots, clipboard=clipboard,
+                            output=input_file, append=append)
+    return step + 1
+
+
+def confirm_transcription(input_file):
+    """
+    Pause so the transcription can be checked (and fixed in an editor) before
+    any report is built from it. Skipped when not interactive.
+    """
+    if not sys.stdin.isatty():
+        return
+    raw = input(f"\nReview {input_file} now if needed. "
+                f"Continue to the reports? [Y/n]: ").strip().lower()
+    if raw in ('n', 'no'):
+        print("Stopped. Re-run without --screenshots once the file is right.")
+        raise SystemExit(0)
+
+
+def run(input_file=INPUT_FILE, from_excel=False, reports=None, trade_date=None,
+        screenshots=(), clipboard=False, append_screenshots=False):
     reports = reports or list(REPORTS)
     outputs = []
     failures = []
     step = 1
+
+    if screenshots or clipboard:
+        step = run_screenshots(input_file, screenshots, clipboard,
+                               append_screenshots, step)
+        confirm_transcription(input_file)
 
     # Every report starts here — no report may be built from anything else.
     entrypoint.require_input(input_file)
@@ -263,6 +299,18 @@ if __name__ == '__main__':
         '--date',
         help="Trade date M/D/YYYY for the flex report (default: previous "
              "business day).")
+    parser.add_argument(
+        '--screenshots', nargs='+', default=[], metavar='PATH',
+        help="Screenshot files/folders to transcribe with Claude into the "
+             "input file first (replaces its contents unless --append).")
+    parser.add_argument(
+        '--clipboard', action='store_true',
+        help="Transcribe the screenshot on the clipboard into the input file "
+             "first.")
+    parser.add_argument(
+        '--append', action='store_true',
+        help="With --screenshots/--clipboard: add to the input file instead of "
+             "replacing it.")
     args = parser.parse_args()
 
     try:
@@ -283,4 +331,7 @@ if __name__ == '__main__':
     run(input_file=args.input,
         from_excel=args.from_excel,
         reports=reports,
-        trade_date=trade_date)
+        trade_date=trade_date,
+        screenshots=args.screenshots,
+        clipboard=args.clipboard,
+        append_screenshots=args.append)
