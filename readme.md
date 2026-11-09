@@ -16,6 +16,7 @@ OI_Change_tool/
 │   ├── generate_final_output.py        # Step 3a: generate final_output.txt (Element Chat)
 │   ├── generate_recap_input_txt.py     # Step 3b: generate recap_input.txt
 │   ├── generate_trade_recap.py         # Step 3c: render recap_input.txt → trade_recap.html
+│   ├── remove_hyperlinks.py            # Run by 3c: unlink insidearbitrage.com links, Roboto font
 │   └── occ_flex.py             # Flex color: OI change from OCC flex reports
 ├── tests/                      # Test suite
 │   ├── test_bloomberg_tickers.py
@@ -132,7 +133,7 @@ When you ask for more than one report, a failure in any single one is reported a
 | Prep | `consolidate.py` | Cuts expired OI lines, then groups blocks that trade the same structure so a series repeated through the day carries one OI Change line. |
 | Prep | `bloomberg_tickers.py` | Turns the OI Change lines into Bloomberg securities in `bloomberg_tickers.txt`. |
 | 1 | `generate_recap_input_txt.py` | Fills OI change + volume → `recap_input.txt`. |
-| 1 | `generate_trade_recap.py` | Renders the branded `trade_recap.html`. |
+| 1 | `generate_trade_recap.py` | Renders the branded `trade_recap.html`, then runs `remove_hyperlinks.py` on it: insidearbitrage.com links become plain text, other links stay (link blue), font set to Roboto. |
 | 2 | `occ_flex.py` | Flex color from OCC → `flex_output.txt`. |
 | 3 | `generate_final_output.py` | OI change + volume for Element Chat → `final_output.txt`. |
 

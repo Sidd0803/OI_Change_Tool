@@ -30,6 +30,8 @@ Notes:
 
 import sys, re, os
 
+from remove_hyperlinks import clean_html
+
 BLUE      = "#08519C"
 BLUE_LITE = "#DEEBF7"
 STRIPE    = "#F2F7FC"
@@ -193,7 +195,8 @@ def build_html(date_str, trades):
         )
 
     body = "\n".join(rows)
-    return (
+    # Unlink insidearbitrage.com links and switch to Roboto (remove_hyperlinks.py).
+    return clean_html(
         f'<table width="100%" cellpadding="0" cellspacing="0" border="0" '
         f'style="font-family:Arial,sans-serif;border-collapse:collapse;border:1px solid {BLUE_LITE};">\n\n'
         f'  <tr><td style="background:{BLUE};padding:12px 16px;">\n'
