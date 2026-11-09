@@ -55,6 +55,7 @@ import generate_final_output
 import generate_trade_recap
 import occ_flex
 import screenshot_to_input
+import remove_hyperlinks
 
 INPUT_FILE = '../data/original_input.txt'
 TEMPLATE_FILE = '../data/template.txt'
@@ -183,7 +184,19 @@ def run_recap(from_excel, step):
         f.write(html)
     print(f"  -> date: {date_str}, {len(trades)} trades")
     print(f"Output written to {RECAP_HTML_FILE}")
-    return step + 2
+
+    _banner(step + 2, "Clean M&A written note -> MA_written_note_cleaned.docx")
+    clean_written_note()
+    return step + 3
+
+
+def clean_written_note():
+    """Unlink insidearbitrage.com + Roboto on data/MA_written_note.docx, if present."""
+    if not os.path.exists(remove_hyperlinks.NOTE_FILE):
+        print(f"  Skipped: no {os.path.basename(remove_hyperlinks.NOTE_FILE)} "
+              f"in data/.")
+        return
+    remove_hyperlinks.clean_docx()
 
 
 def run_oi(from_excel, step):

@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 data/occ/
 data/screenshots/
+# M&A written note: local input/output, not shared
+data/MA_written_note.docx
+data/MA_written_note_cleaned.docx

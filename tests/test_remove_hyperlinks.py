@@ -69,5 +69,72 @@ class TestRecapIsCleaned(unittest.TestCase):
                                  '<table style="font-family:Roboto,Arial;">x</table>')
 
 
+def _docx_with_links(path):
+    """Word file with one insidearbitrage.com link, one other link, plain text."""
+    from docx import Document
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+
+    doc = Document()
+    p = doc.add_paragraph()
+    p.add_run('Deal: ')
+    for url, text in (('https://www.insidearbitrage.com/deal', 'WBD/PSKY'),
+                      ('https://www.sec.gov/filing', 'S-4')):
+        r_id = doc.part.relate_to(url, rh._HYPERLINK_RELTYPE, is_external=True)
+        link = OxmlElement('w:hyperlink')
+        link.set(qn('r:id'), r_id)
+        run = OxmlElement('w:r')
+        t = OxmlElement('w:t')
+        t.text = text
+        run.append(t)
+        link.append(run)
+        p._p.append(link)
+    doc.save(path)
+
+
+class TestCleanDocx(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.src = os.path.join(self.tmp.name, 'note.docx')
+        self.dst = os.path.join(self.tmp.name, 'note_cleaned.docx')
+        _docx_with_links(self.src)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def xml(self):
+        from docx import Document
+        return Document(self.dst).element.body.xml
+
+    def test_unlinks_domain_keeps_other_link(self):
+        self.assertEqual(rh.clean_docx(self.src, self.dst), 1)
+        body = self.xml()
+        self.assertEqual(body.count('<w:hyperlink'), 1)
+        self.assertIn('WBD/PSKY', body)
+        self.assertNotIn(rh._MARKER, body)
+
+    def test_formatting(self):
+        rh.clean_docx(self.src, self.dst)
+        body = self.xml()
+        self.assertEqual(body.count('w:ascii="Roboto"'), 3)
+        self.assertIn('w:val="000000"', body)   # unlinked run is black
+        self.assertIn('w:val="0563C1"', body)   # remaining link is blue
+        self.assertIn('<w:u w:val="none"/>', body)
+
+    def test_cli_defaults_to_data_note(self):
+        orig = (rh.NOTE_FILE, rh.NOTE_CLEANED_FILE)
+        rh.NOTE_FILE, rh.NOTE_CLEANED_FILE = self.src, self.dst
+        try:
+            self.assertEqual(rh.main([]), 0)
+        finally:
+            rh.NOTE_FILE, rh.NOTE_CLEANED_FILE = orig
+        self.assertTrue(os.path.exists(self.dst))
+
+    def test_default_paths_point_at_data_folder(self):
+        self.assertEqual(os.path.dirname(rh.NOTE_FILE),
+                         os.path.normpath(os.path.join(ROOT, 'data')))
+        self.assertEqual(os.path.basename(rh.NOTE_FILE), 'MA_written_note.docx')
+
+
 if __name__ == '__main__':
     unittest.main()
