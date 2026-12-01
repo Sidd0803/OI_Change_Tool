@@ -113,6 +113,33 @@ class TestPatternD(unittest.TestCase):
         self.assertEqual(result, ["AAPL Jun27 150 Put", "AAPL Sep28 160 Call"])
 
 
+class TestPatternF(unittest.TestCase):
+    """Explicit legs — each leg names its own Call/Put, no spread keyword."""
+
+    def test_two_expiries_explicit_put_and_call(self):
+        result = parse_line_options(
+            "CZR Jun 25 Put / Jan 30 Call bot 114x for .40 (put over); "
+            "stk ref 29.385"
+        )
+        self.assertEqual(result, ["CZR Jun 25 Put", "CZR Jan 30 Call"])
+
+    def test_second_leg_inherits_expiry(self):
+        result = parse_line_options("AAPL Jun 150 Call / 160 Call 1k traded")
+        self.assertEqual(result, ["AAPL Jun 150 Call", "AAPL Jun 160 Call"])
+
+    def test_no_spaces_around_slash(self):
+        result = parse_line_options("AAPL Jun 150 Call/Sep 160 Put 1k live")
+        self.assertEqual(result, ["AAPL Jun 150 Call", "AAPL Sep 160 Put"])
+
+    def test_plural_and_typo_legs(self):
+        result = parse_line_options("AAPL Jun 150 Puts / Sep 160 Calls 1k live")
+        self.assertEqual(result, ["AAPL Jun 150 Put", "AAPL Sep 160 Call"])
+
+    def test_weekly_and_year_qualified_legs(self):
+        result = parse_line_options("AAPL 15Jun 150.5 Put / Sep28 160 Call 2k live")
+        self.assertEqual(result, ["AAPL 15Jun 150.5 Put", "AAPL Sep28 160 Call"])
+
+
 class TestEdgeCases(unittest.TestCase):
 
     def test_empty_line(self):

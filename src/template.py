@@ -37,6 +37,7 @@ def _parse_segment(seg, ticker):
     Handles:
       A. EXPIRY STRIKE1/STRIKE2 [ratio] CS|PS|RR|Call Spread|Put Spread
       B. EXPIRY1/EXPIRY2 STRIKE CS|PS|RR|Call Spread|Put Spread
+      F. EXPIRY1 STRIKE1 Call/Put / [EXPIRY2] STRIKE2 Call/Put (legs spelled out)
       C. EXPIRY STRIKE Call/Put (single option, including typos)
     """
     # ── Pattern A: same expiry, two strikes ──────────────────────────────────
@@ -94,6 +95,23 @@ def _parse_segment(seg, ticker):
     if m:
         return [f"{ticker} {m.group(1)} {m.group(2)} Put",
                 f"{ticker} {m.group(1)} {m.group(2)} Call"]
+
+    # ── Pattern F: explicit legs, each naming its own Call/Put ───────────────
+    # e.g. "CZR Jun 25 Put / Jan 30 Call bot 114x for .40 (put over)"
+    #      "AAPL Jun 150 Call / 160 Call"  (second leg inherits the expiry)
+    # No spread keyword here — the option type is spelled out on each leg, so
+    # this must be tried before Pattern C, which would only see the first leg.
+    m = re.search(
+        rf'({EXPIRY_RE})\s+({STRIKE_RE})\s+({OPT_RE})\s*/\s*'
+        rf'(?:({EXPIRY_RE})\s+)?({STRIKE_RE})\s+({OPT_RE})',
+        seg, re.IGNORECASE
+    )
+    if m:
+        exp1, s1, opt1 = m.group(1), m.group(2), _normalize(m.group(3))
+        exp2, s2, opt2 = m.group(4) or m.group(1), m.group(5), _normalize(m.group(6))
+        if opt1 and opt2:
+            return [f"{ticker} {exp1} {s1} {opt1}",
+                    f"{ticker} {exp2} {s2} {opt2}"]
 
     # ── Pattern C: single option ─────────────────────────────────────────────
     m = re.search(

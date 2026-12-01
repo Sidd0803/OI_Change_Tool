@@ -1,557 +1,764 @@
-AAPL Sep 600 Call 1,028x traded 0.03 elec live; stk ref 341.40 - looks bot
+AAPL Apr 375 Call 1k traded 15.00 vs 345.95 stk 39d - looks bot
 
-AAPL Sep 600 Call OI Change: 1228 / Volume = 1228
+AAPL Apr 375 Call OI Change: 928 / Volume = 1039
 ---------------------------------
-AAPL Jul31st 295 Put 1k traded 0.13 elec live; stk ref 338.04 - looks bot
+AAPL Jan 280 Put 2,833x traded 1.46 elec live; stk ref 347.93 - looks bot
 
-AAPL Jul31st 295 Put OI Change: -598 / Volume = 1684
+AAPL Jan 280 Put OI Change: -666 / Volume = 6487
 ---------------------------------
-AAPL Aug7th 325 Put 5,725x traded 3.01 elec live; stk ref 338.99 - looks bot
+AAPL Nov6th 165 Put 5k traded 0.01 elec live; stk ref 345.94 - looks sold
+AAPL Nov6th 165 Put 3,999x traded 0.01 elec live; stk ref 345.97 - looks bot
 
-AAPL Aug7th 325 Put OI Change: 14975 / Volume = 16647
+AAPL Nov6th 165 Put OI Change: 40419 / Volume = 40420
 ---------------------------------
-AAPL Aug7th 325 Put 1,756x traded 3.05 elec live; stk ref 339.07, 14.1k OTD - looks bot
+AMD Nov6th 320 Put 1k traded 0.17 elec live; stk ref 510.88 - looks sold
+AMD Nov6th 320 Put 5k traded 0.17 elec live; stk ref 511.10 - looks sold
+AMD Nov6th 320 Put 2k traded 0.17 elec live; stk ref 511.52 - looks sold
 
-AAPL Aug7th 325 Put OI Change: 14975 / Volume = 16647
+AMD Nov6th 320 Put OI Change: 8027 / Volume = 8544
 ---------------------------------
-AAPL Aug 290 Call 1,223x traded 51.10 (looks bot), Sep 295 Call 1,223x traded 48.80 (looks bot), elec live; stk ref 339.82
+AMD Dec 370 Put 2,050x traded 3.7501 elec live; stk ref 515.00 - looks sold
 
-AAPL Aug 290 Call OI Change: -261 / Volume = 1768
-AAPL Sep 295 Call OI Change: 1351 / Volume = 1940
+AMD Dec 370 Put OI Change: 1511 / Volume = 2281
 ---------------------------------
-AAPL:
-Jul31st 310 Put 2.4k traded 0.37 - traded mid
-Jul31st 315 Put 4.2k traded 0.58 - traded mid
-Jul31st 320 Put 4.2k traded 0.99 - traded mid
-Jul31st 325 Put 6k traded 1.68 - looks bot
-elec live; stk ref 339.52
+AMD Dec 680 Call 1k traded 4.95 vs 499.55 stk 10d - looks sold
 
-AAPL Jul31st 310 Put OI Change: 3438 / Volume = 6992
-AAPL Jul31st 315 Put OI Change: 4302 / Volume = 8828
-AAPL Jul31st 320 Put OI Change: 2155 / Volume = 11270
-AAPL Jul31st 325 Put OI Change: 8343 / Volume = 12604
+AMD Dec 680 Call OI Change: 856 / Volume = 1364
 ---------------------------------
-AAPL Aug 310 Put 3.5k traded 2.22 elec live; stk ref 339.30 - looks bot
+AMZN Nov 240 Put 1k traded 11.60 (looks bot), Nov 230 Put 1k traded 6.13 (looks bot), elec live; stk ref 232.78
 
-AAPL Aug 310 Put OI Change: 3760 / Volume = 5124
+AMZN Nov 240 Put OI Change: -1461 / Volume = 6182
+AMZN Nov 230 Put OI Change: -2320 / Volume = 9130
 ---------------------------------
-AMZN Dec28 175 Put 1k traded 18.75 vs 230.10 stk 19d - looks bot
+AMZN Nov 265 Call 13,125x traded 0.57 (looks bot), Nov 295 Call 13,125x traded 0.11 (traded mid), elec live; stk ref 233.06
 
-AMZN Dec28 175 Put OI Change: 1007 / Volume = 1022
+AMZN Nov 265 Call OI Change: -7413 / Volume = 20624
+AMZN Nov 295 Call OI Change: -6840 / Volume = 15129
 ---------------------------------
-AMZN Aug 225 Put 10k traded 7.40 (looks bot), Oct 205 Put 5k traded 5.00 (looks sold), live; stk ref 231.45
+AMZN Nov 250 Call 1k traded 2.10 elec live; stk ref 233.27 - looks sold
 
-AMZN Aug 225 Put OI Change: -7077 / Volume = 10703
-AMZN Oct 205 Put OI Change: 4914 / Volume = 5180
+AMZN Nov 250 Call OI Change: 2327 / Volume = 10379
 ---------------------------------
-AMZN Jul31st 200 Put 2k traded 0.57 elec live; stk ref 231.63 - looks bot
+AMZN Nov 220 Put 2k traded 1.70 vs 238.74 stk 16d - looks bot
 
-AMZN Jul31st 200 Put OI Change: 3223 / Volume = 7335
+AMZN Nov 220 Put OI Change: 899 / Volume = 8123
 ---------------------------------
-AMZN Jul31st 250 Call 2,850x traded 2.04 (looks bot), Jul31st 255 Call 2,850x traded 1.25 (looks sold), elec live; stk ref 231.26
+AMZN Jan 265 Call 2.4k traded 4.79 vs 236.58 stk 25d - looks sold
 
-AMZN Jul31st 250 Call OI Change: 3087 / Volume = 9990
-AMZN Jul31st 255 Call OI Change: 3570 / Volume = 4817
+AMZN Jan 265 Call OI Change: 1299 / Volume = 3476
 ---------------------------------
-BE Flex:
+AMZN Mar 260 Put 1,160x traded 30.50 elec live; stk ref 239.09 - looks bot
 
+AMZN Mar 260 Put OI Change: -296 / Volume = 1608
 ---------------------------------
-BSX Aug7th 44 Put 3k traded 1.08 (looks sold), Aug7th 43.5 Put 3k traded 0.90 (traded mid), elec live; stk ref 46.78
+AMZN Dec27 210 Put 1k traded 17.59 vs 238.29 stk 28d - looks bot
 
-BSX Aug7th 44 Put OI Change: 2393 / Volume = 4031
-BSX Aug7th 43.5 Put OI Change: -1561 / Volume = 3059
+AMZN Dec27 210 Put OI Change: 561 / Volume = 1498
 ---------------------------------
-BSX:
-Jul31st 51 Call 1.4k traded 0.53 - looks sold
-Jul31st 43 Put 1.4k traded 0.50 - looks sold
-Jul31st 46 Put 1.4k traded 1.51 - looks bot
-live; stk ref 46.77
+AMZN Nov 275 Call 21,032x traded 0.56 live; stk ref 239.99, 27.9k OTD - looks bot
 
-BSX Jul31st 51 Call OI Change: 1479 / Volume = 1517
-BSX Jul31st 43 Put OI Change: 1378 / Volume = 1559
-BSX Jul31st 46 Put OI Change: 1520 / Volume = 1878
+AMZN Nov 275 Call OI Change: 20224 / Volume = 54355
 ---------------------------------
-BSX Jul31st 49 Call 2,780x traded 1.00 elec live; stk ref 46.55 - looks bot
+AMZN Nov13th 260 Call 8,965x traded 1.17 (looks sold), Oct30th 275 Call 8,965x traded 0.02 (looks bot), elec live; stk ref 240.89
 
-BSX Jul31st 49 Call OI Change: 2827 / Volume = 2886
+AMZN Nov13th 260 Call OI Change: 9452 / Volume = 10581
 ---------------------------------
-BSX Jul31st 55 Call 1,233x traded 0.10 elec live; stk ref 46.59 - looks sold
+AMZN Nov6th 242.5 Call 2k traded 4.26 (looks bot), Nov6th 247.5 Call 2k traded 2.41 (looks sold), elec live; stk ref 240.46
 
-BSX Jul31st 55 Call OI Change: 1836 / Volume = 2868
+AMZN Nov6th 242.5 Call OI Change: 2765 / Volume = 4773
+AMZN Nov6th 247.5 Call OI Change: 4501 / Volume = 7018
 ---------------------------------
-BSX Sep 50 Call 2.5k traded 2.07 vs 46.40 stk 39d - looks sold
+AMZN Jan 220 Call 5k traded 26.90 (looks bot), Nov 240 Call 5k traded 7.40 (traded mid), elec live; stk ref 238.60
 
-BSX Sep 50 Call OI Change: -1950 / Volume = 10179
+AMZN Jan 220 Call OI Change: 4089 / Volume = 6161
+AMZN Nov 240 Call OI Change: -3931 / Volume = 11071
 ---------------------------------
-GOOG Sep 350/380 CS bot 5300 for 6.31 vs 332.70
+ARM Nov 155 Put 1.1k traded 1.85 vs 203.94 stk 8d - looks bot
 
-GOOG Sep 350 Call OI Change: 5001 / Volume = 6008
-GOOG Sep 380 Call OI Change: 5075 / Volume = 5779
+ARM Nov 155 Put OI Change: 1088 / Volume = 1260
 ---------------------------------
-GOOG Jan 300 Put 3.5k traded 13.40 vs 333.62 stk 26d - looks bot
+AVGO Jan 350 Call 1.4k traded 18.80 elec live; stk ref 326.65 - looks sold
 
-GOOG Jan 300 Put OI Change: -2656 / Volume = 3735
+AVGO Jan 350 Call OI Change: 464 / Volume = 3012
 ---------------------------------
-IGV Aug14th 86 Put 4,946x traded 1.25 live; stk ref 90.96 - looks bot
+AXTI Dec 85 Call 1.7k traded 1.30 elec live; stk ref 52.80 - looks sold
 
-IGV Aug14th 86 Put OI Change: 6406 / Volume = 6443
+AXTI Dec 85 Call OI Change: 215 / Volume = 2561
 ---------------------------------
-IGV Aug 80 Put 1k traded 0.50 elec live; stk ref 89.97 - looks sold
+CRWV Mar 50 Put 1.5k traded 8.90 live; stk ref 55.61 - looks bot
+CRWV Mar 50 Put 1.5k traded 8.70 vs 55.67 stk 32d - looks sold
 
-IGV Aug 80 Put OI Change: -1472 / Volume = 3488
+CRWV Mar 50 Put OI Change: 509 / Volume = 2096
 ---------------------------------
-IGV Aug 80 Put 1k traded 0.50 elec live; stk ref 90.41 - looks sold
+CRWV Dec27 35 Put 2k traded 7.30 vs 56.40 stk 16d - looks bot
 
-IGV Aug 80 Put OI Change: -1472 / Volume = 3488
+CRWV Dec27 35 Put OI Change: 0 / Volume = 2002
 ---------------------------------
-IGV Jul31st 87.5 Put 2k traded 0.45 live; stk ref 91.29 - looks bot
+CRWV Nov27 60 Put 1k traded 20.40 elec live; stk ref 55.06 - looks bot
 
-IGV Jul31st 87.5 Put OI Change: 1961 / Volume = 2064
+CRWV Nov27 60 Put OI Change: 2 / Volume = 1006
 ---------------------------------
-IGV Jul31st 88 Call sold 100k @ 3.46 vs 91.00
+CRWV Jan28 35 Put 2k traded 7.95 vs 54.96 stk 15d - looks bot
 
-IGV Jul31st 88 Call OI Change: -44131 / Volume = 100085
+CRWV Jan28 35 Put OI Change: 1998 / Volume = 2016
 ---------------------------------
-KLAC Jun 165 Put 1k traded 38.00 live; stk ref 193.15 - looks bot
+CRWV Apr 40 Put 4.5k traded 5.41 live; stk ref 54.31 - looks sold
+CRWV Apr 40 Put 4.5k traded 5.36 live; stk ref 54.55 - looks sold
+CRWV Apr 40 Put 4.5k traded 5.35 vs 54.57 stk 18d - looks sold
 
-KLAC Jun 165 Put OI Change: 1000 / Volume = 1003
+CRWV Apr 40 Put OI Change: 4376 / Volume = 4666
 ---------------------------------
-META Sep 550 Put 1k traded 19.70 vs 594.04 stk 28d - looks sold
+CRWV Mar 40 Put 2.5k traded 4.83 live; stk ref 54.54 - looks bot
+CRWV Mar 40 Put 2.5k traded 4.75 vs 54.80 stk 20d - looks sold
 
-META Sep 550 Put OI Change: 1648 / Volume = 1945
+CRWV Mar 40 Put OI Change: 2702 / Volume = 4225
 ---------------------------------
-META Aug 700 Call 1.5k traded 5.15 vs 594.27 stk 13d - looks sold
+CRWV Dec4th 52 Put 3.1k traded 5.85 vs 53.95 stk 38d - looks sold
 
-META Aug 700 Call OI Change: 984 / Volume = 2552
+CRWV Dec4th 52 Put OI Change: 3103 / Volume = 3223
 ---------------------------------
-META Aug 620 Call 1k traded 22.40 elec live; stk ref 594.17 - looks sold
+DELL Dec 290 Put 2.9k traded 3.45 live; stk ref 427.45 - traded mid
 
-META Aug 620 Call OI Change: 548 / Volume = 3969
+DELL Dec 290 Put OI Change: 2970 / Volume = 3539
 ---------------------------------
-META Aug 625 Put 1k traded 50.30 live; stk ref 594.93 - looks bot
+DT Nov 65 Call 1,866x traded 1.24 (looks bot), Nov 80 Call 1,866x traded 0.15 (traded mid), elec live; stk ref 57.33
 
-META Aug 625 Put OI Change: -342 / Volume = 1510
+DT Nov 65 Call OI Change: 1300 / Volume = 9993
+DT Nov 80 Call OI Change: 4828 / Volume = 4932
 ---------------------------------
-META Jan 750 Call 16k traded 25.58 vs 595.00 stk 28d - looks sold
+GLW Mar 145 Call 1k traded 10.05 vs 123.80 stk 40d - looks bot
+GLW Mar 145 Call 1k traded 10.05 live; stk ref 123.52 - looks sold
 
-META Jan 750 Call OI Change: 11638 / Volume = 16350
+GLW Mar 145 Call OI Change: 1011 / Volume = 1027
 ---------------------------------
-MSFT Jul31st 390 Call 1.2k traded 17.60 (looks bot), Jul31st 395 Call 1.2k traded 14.95 (traded mid), elec live; stk ref 396.62
+GOOG Nov 335 Call 2,446x traded 0.45 elec live; stk ref 278.54 - looks bot
 
-MSFT Jul31st 390 Call OI Change: 411 / Volume = 4186
-MSFT Jul31st 395 Call OI Change: 241 / Volume = 5358
+GOOG Nov 335 Call OI Change: -3570 / Volume = 4345
 ---------------------------------
-MSFT Sep 350 Put 1k traded 6.40 vs 394.80 stk 18d - looks bot
+GOOG Jan 275 Put 4,137x traded 13.40 elec live; stk ref 277.07 - looks sold
 
-MSFT Sep 350 Put OI Change: -781 / Volume = 2759
+GOOG Jan 275 Put OI Change: 5183 / Volume = 6430
 ---------------------------------
-MSFT Jul31st 400 Call 1k traded 10.76 (looks bot), Jul31st 370 Put 1k traded 5.34 (looks bot), vs 393.77 stk 22d
+GOOGL Nov2nd 280 Call 1k traded 3.84 (looks bot), Oct30th 282.5 Call 1k traded 1.34 (looks bot), elec live; stk ref 281.35
 
-MSFT Jul31st 400 Call OI Change: 2013 / Volume = 8361
-MSFT Jul31st 370 Put OI Change: 877 / Volume = 3497
+GOOGL Nov2nd 280 Call OI Change: 1063 / Volume = 11965
 ---------------------------------
-MSFT Aug28th 415 Call 3.2k traded 11.62 (looks sold), Aug28th 375 Put 3.2k traded 10.60 (looks sold), live; stk ref 394.85
+GOOGL Jan 280 Call 1.6k traded 17.75 vs 281.72 stk 57d - looks sold
 
-MSFT Aug28th 415 Call OI Change: 3202 / Volume = 3239
-MSFT Aug28th 375 Put OI Change: 3180 / Volume = 3261
+GOOGL Jan 280 Call OI Change: 2179 / Volume = 4304
 ---------------------------------
-MSFT Aug7th 390 Call 1,172x traded 18.94 (looks sold), Aug7th 400 Call 1,172x traded 14.11 (looks bot), elec live; stk ref 395.59
+GOOGL Dec 280 Call 2.4k traded 13.40 vs 280.24 stk 54d - looks sold
 
-MSFT Aug7th 390 Call OI Change: -5 / Volume = 1928
-MSFT Aug7th 400 Call OI Change: -168 / Volume = 2211
+GOOGL Dec 280 Call OI Change: 3837 / Volume = 5244
 ---------------------------------
-MSFT Sep4th 430 Call 1k traded 10.40 elec live; stk ref 398.50 - looks sold
+GOOGL Jun 200 Put 1.5k traded 3.10 vs 281.05 stk 8d - looks sold
 
-MSFT Sep4th 430 Call OI Change: 1016 / Volume = 1142
+GOOGL Jun 200 Put OI Change: 956 / Volume = 1577
 ---------------------------------
-MSFT Aug 430 Call 1k traded 8.45 (looks sold), Aug 500 Call 1k traded 1.05 (looks bot), vs 398.80 stk 23d
+GOOGL May 230 Put 2.3k traded 7.10 vs 281.22 stk 16d - looks bot
 
-MSFT Aug 430 Call OI Change: 701 / Volume = 2572
-MSFT Aug 500 Call OI Change: -719 / Volume = 2540
+GOOGL May 230 Put OI Change: 2392 / Volume = 2397
 ---------------------------------
-MSFT Sep 440 Call 1k traded 10.40 elec live; stk ref 400.00 - looks sold
+GOOGL Feb 280 Call 1.6k traded 22.95 vs 280.90 stk 57d - looks bot
 
-MSFT Sep 440 Call OI Change: 315 / Volume = 1346
+GOOGL Feb 280 Call OI Change: 1841 / Volume = 2342
 ---------------------------------
-MSFT Sep 400 Put 1.3k traded 24.07 (looks bot), Sep 350 Put 1.3k traded 5.82 (looks sold), vs 397.26 stk 31d
+GOOGL Mar 325 Call 2.5k traded 10.20 live; stk ref 282.73 - looks sold
+GOOGL Mar 325 Call 2.5k traded 10.28 vs 282.51 stk 31d - looks sold
 
-MSFT Sep 400 Put OI Change: 322 / Volume = 1474
-MSFT Sep 350 Put OI Change: -781 / Volume = 2759
+GOOGL Mar 325 Call OI Change: 2469 / Volume = 2722
 ---------------------------------
-MSFT Mar 300 Put 1k traded 8.28 vs 395.00 stk 12d - looks sold
+GOOGL Nov 330 Call 10k traded 0.60 elec live; stk ref 282.38 - looks sold
 
-MSFT Mar 300 Put OI Change: 878 / Volume = 1168
+GOOGL Nov 330 Call OI Change: 10108 / Volume = 20603
 ---------------------------------
-MU Jul31st 700 Put 1,999x traded 6.35 elec live; stk ref 812.80 - looks sold
+GOOGL Dec 250 Put 3k traded 2.4301 elec live; stk ref 281.95 - looks sold
 
-MU Jul31st 700 Put OI Change: 1737 / Volume = 7053
+GOOGL Dec 250 Put OI Change: 3346 / Volume = 4546
 ---------------------------------
-MU Jul31st 830 Put 1k traded 36.70 elec live; stk ref 830.00 - looks sold
+GOOGL Feb 265 Put 1.5k traded 11.30 vs 282.52 stk 31d - looks bot
 
-MU Jul31st 830 Put OI Change: 30 / Volume = 3175
+GOOGL Feb 265 Put OI Change: 1588 / Volume = 1639
 ---------------------------------
-MU Flex:
+GOOGL Feb 350 Call 1,156x traded 3.75 (looks sold), Feb 365 Call 1,156x traded 2.65 (traded mid), elec live; stk ref 278.94
 
+GOOGL Feb 350 Call OI Change: -3176 / Volume = 7934
+GOOGL Feb 365 Call OI Change: -2993 / Volume = 7450
 ---------------------------------
-MU Jul31st 520 Put 3.9k traded 0.25 live; stk ref 825.80 - looks sold
+IGV Dec 107 Put 1,160x traded 6.56 elec live; stk ref 103.92 - looks bot
 
-MU Jul31st 520 Put OI Change: -3595 / Volume = 4098
+IGV Dec 107 Put OI Change: -1762 / Volume = 7919
 ---------------------------------
-NBIS Flex:
+IGV Jan 95 Put 1k traded 2.68 elec live; stk ref 103.78 - looks bot
 
+IGV Jan 95 Put OI Change: 1472 / Volume = 1646
 ---------------------------------
-NBIS Flex:
+INTC Oct30th 88 Put 2,018x traded 19.97 (looks sold), Nov6th 65 Put 2,018x traded 1.88 (looks bot), elec live; stk ref 67.97
 
+INTC Nov6th 65 Put OI Change: 3367 / Volume = 26200
 ---------------------------------
-NBIS Flex:
+INTC Dec 100 Call 1,030x traded 0.37 elec live; stk ref 66.35 - looks sold
+INTC Dec 100 Call 1,105x traded 0.41 elec live; stk ref 66.42 - looks bot
 
+INTC Dec 100 Call OI Change: -954 / Volume = 15530
 ---------------------------------
-NOW Jul31st 112 Call 1.5k traded 2.30 (looks sold), Jul31st 114 Call 1.5k traded 1.64 (looks bot), elec live; stk ref 109.96
+INTC Dec 65 Call 1.1k traded 6.83 (looks bot), Dec 70 Call 1.1k traded 4.62 (looks sold), elec live; stk ref 66.64
 
-NOW Jul31st 112 Call OI Change: -774 / Volume = 5568
-NOW Jul31st 114 Call OI Change: -1068 / Volume = 2597
+INTC Dec 65 Call OI Change: 858 / Volume = 6349
+INTC Dec 70 Call OI Change: 279 / Volume = 17771
 ---------------------------------
-NOW Jan28 110 Put 1.4k traded 27.35 vs 110.66 stk 34d - looks sold
+INTC Feb 55 Put 3k traded 3.40 vs 65.86 stk 22d - looks sold
 
-NOW Jan28 110 Put OI Change: 1403 / Volume = 1411
+INTC Feb 55 Put OI Change: 6625 / Volume = 8467
 ---------------------------------
-NOW Dec 60 Put 9,095x traded 0.94 elec live; stk ref 111.30 - looks sold
+INTC Dec 180 Call 1k traded 0.04 elec live; stk ref 65.75 - looks sold
 
-NOW Dec 60 Put OI Change: -6479 / Volume = 9105
+INTC Dec 180 Call OI Change: -5 / Volume = 1403
 ---------------------------------
-NOW Sep 110 Call 1k traded 10.70 elec live; stk ref 111.52 - looks sold
+INTC Nov 110 Call 1.5k traded 0.05 elec live; stk ref 65.56 - looks sold
 
-NOW Sep 110 Call OI Change: -3121 / Volume = 3839
+INTC Nov 110 Call OI Change: -5224 / Volume = 15257
 ---------------------------------
-NOW Jun 85 Put 2027x traded 10.45 elec live; stk ref 109.52 - looks bot
+INTC Jan29 65 Put 2k traded 17.71 vs 65.36 stk 32d - looks sold
 
-NOW Jun 85 Put OI Change: 2202 / Volume = 3022
+INTC Jan29 65 Put OI Change: 3627 / Volume = 3890
 ---------------------------------
-NOW Aug 85 Put 2k traded 0.40 elec live stk ref 110.19 - looks bot
+INTC Apr 70 Put 2k traded 12.16 vs 65.42 stk 48d - looks sold
 
-NOW Aug 85 Put OI Change: -295 / Volume = 3043
+INTC Apr 70 Put OI Change: 1798 / Volume = 3335
 ---------------------------------
-NOW Aug 100 Put 3k traded 2.31 vs 111.02 stk 23d - looks sold
+INTC Nov13th 110 Call 1k traded 0.02 elec live; stk ref 65.14 - looks sold
 
-NOW Aug 100 Put OI Change: -1431 / Volume = 3719
+INTC Nov13th 110 Call OI Change: 295 / Volume = 1980
 ---------------------------------
-NOW Jan 90 Put 1,750x traded 7.09 (looks bot), Jan 70 Put 1,750x traded 2.29 (looks sold), elec live; stk ref 111.62
+INTC Jun 65 Put 2,717x traded 10.7901 live; stk ref 64.94 - looks sold
+INTC Jun 65 Put 2k traded 10.10 elec live; stk ref 66.08 - looks bot
+INTC Jun 65 Put 2k traded 10.05 vs 67.06 stk 37.2k shares - looks bot
+INTC Jun 65 Put 2k traded 9.90 vs 67.06 stk 37.2k shares - looks sold
+INTC Jun 65 Put 3k traded 10.75 elec live; stk ref 64.47, 28.1k OTD - looks sold
 
-NOW Jan 90 Put OI Change: 1809 / Volume = 2063
-NOW Jan 70 Put OI Change: 1562 / Volume = 2086
+INTC Jun 65 Put OI Change: 11355 / Volume = 28723
 ---------------------------------
-NVDA Jul31st 192.5 Put 2k traded 2.93 (looks bot), Jul31st 190 Put 2k traded 2.07 (looks sold), elec live; stk ref 195.40
+INTC Jun 70 Call 2,717x traded 10.7101 live; stk ref 64.94 - looks sold
 
-NVDA Jul31st 192.5 Put OI Change: -154 / Volume = 12148
-NVDA Jul31st 190 Put OI Change: 513 / Volume = 24632
+INTC Jun 70 Call OI Change: 7818 / Volume = 11086
 ---------------------------------
-NVDA Aug7th 192.5 Put 2k traded 4.72 (looks sold), Aug7th 190 Put 2k traded 3.81 (looks bot), elec live; stk ref 195.29
+INTC Jan 60 Put 1,125x traded 4.25 elec live; stk ref 64.90 - looks sold
 
-NVDA Aug7th 192.5 Put OI Change: 2587 / Volume = 4715
-NVDA Aug7th 190 Put OI Change: 2282 / Volume = 6932
+INTC Jan 60 Put OI Change: 3270 / Volume = 16824
 ---------------------------------
-NVDA Aug7th 185 Put 1,634x traded 2.33 elec live; stk ref 195.01 - looks sold
+INTC Nov6th 110 Call 1,111x traded 0.01 elec live; stk ref 64.65 - looks sold
+INTC Nov6th 110 Call 1,016x traded 0.01 elec live; stk ref 65.16 - looks sold
+INTC Nov6th 110 Call 1,111x traded 0.01 elec live; stk ref 65.13 - looks sold
+INTC Nov6th 110 Call 1,111x traded 0.01 elec live; stk ref 65.02 - looks sold
+INTC Nov6th 110 Call 1,111x traded 0.01 elec live; stk ref 65.00 - looks sold
+INTC Nov6th 110 Call 1,111x traded 0.01 elec live; stk ref 64.98 - looks sold
 
-NVDA Aug7th 185 Put OI Change: 1085 / Volume = 4335
+INTC Nov6th 110 Call OI Change: 3192 / Volume = 18061
 ---------------------------------
-NVDA Oct 250 Call 3k traded 1.89 (looks sold), Oct 260 Call 3k traded 1.30 (looks bot), elec live; stk ref 194.15
+INTC Jan 80 Put 1k traded 17.00 vs 64.84 stk 73d - looks sold
 
-NVDA Oct 250 Call OI Change: -215 / Volume = 5324
-NVDA Oct 260 Call OI Change: -2832 / Volume = 3740
+INTC Jan 80 Put OI Change: -1309 / Volume = 3115
 ---------------------------------
-NVDA Aug28th 210 Call 2,450x traded 4.70 (looks sold), Nov 245 Call 2,450x traded 4.70 (looks sold), live; stk ref 194.38
+INTC Jun28 50 Put 1k traded 8.30 vs 64.30 stk 20d - looks sold
 
-NVDA Aug28th 210 Call OI Change: 2067 / Volume = 4115
-NVDA Nov 245 Call OI Change: -810 / Volume = 2626
+INTC Jun28 50 Put OI Change: 1052 / Volume = 1055
 ---------------------------------
-NVDA Aug7th 195 Call 4,756x traded 6.00 elec live; stk ref 195.00 - looks sold
+INTC Dec28 55 Put 1.3k traded 12.40 vs 64.41 stk 22d - looks sold
 
-NVDA Aug7th 195 Call OI Change: 7667 / Volume = 13948
+INTC Dec28 55 Put OI Change: 1565 / Volume = 2749
 ---------------------------------
-NVDA Jul31st 195 Put 1.8k traded 4.81 vs 193.41 stk 54d - looks bot
+INTC Mar 55 Put 5k traded 4.30 vs 64.55 stk 24d - looks sold
 
-NVDA Jul31st 195 Put OI Change: -3424 / Volume = 22017
+INTC Mar 55 Put OI Change: 8004 / Volume = 10910
 ---------------------------------
-NVDA Aug 190 Put 1k traded 6.61 vs 193.48 stk 38d - looks bot
+INTC Jun 60 Put 5k traded 7.80 elec live; stk ref 65.47 - looks bot
+INTC Jun 60 Put 5k traded 7.60 elec live; stk ref 65.95 - looks sold
 
-NVDA Aug 190 Put OI Change: -626 / Volume = 12010
+INTC Jun 60 Put OI Change: 14444 / Volume = 21470
 ---------------------------------
-NVDA Aug7th 180 Put 3,339x traded 1.43 elec live; stk ref 194.34 - looks sold
+INTC Jan 55/Nov 70 1x1.59 Call Spread 41k paid $39,760,000 vs 64.62 stk 1m shares
 
-NVDA Aug7th 180 Put OI Change: 61342 / Volume = 77422
 ---------------------------------
-NVDA Jul31st 212.5 Call 7.5k traded 0.14 (looks bot), Jul31st 220 Call 7.5k traded 0.04 (looks sold), elec live; stk ref 193.70
+INTC Jan28 45 Put 2.2k traded 5.00 vs 65.36 stk 17d - looks bot
 
-NVDA Jul31st 212.5 Call OI Change: -10581 / Volume = 22581
-NVDA Jul31st 220 Call OI Change: -17090 / Volume = 32339
+INTC Jan28 45 Put OI Change: 1066 / Volume = 2868
 ---------------------------------
-NVDA Jul31st 212.5 Call 7.5k traded 0.14 (looks bot), Jul31st 220 Call 7.5k traded 0.04 (looks sold), live; stk ref 193.74
+INTC Nov 65 Put 5k traded 4.10 vs 64.71 stk 49d - looks sold
+INTC Nov 65 Put 5k traded 4.10 vs 64.71 stk 49d - looks sold
 
-NVDA Jul31st 212.5 Call OI Change: -10581 / Volume = 22581
-NVDA Jul31st 220 Call OI Change: -17090 / Volume = 32339
+INTC Nov 65 Put OI Change: 4903 / Volume = 20053
 ---------------------------------
-NVDA Dec27 210 Call 4,737x traded 37.15 elec live; stk ref 193.34 - traded mid
+INTC Nov 90 Put 2,999x traded 24.10 elec live; stk ref 65.96 - looks sold
 
-NVDA Dec27 210 Call OI Change: -391 / Volume = 6500
+INTC Nov 90 Put OI Change: 2366 / Volume = 4673
 ---------------------------------
-NVDA Aug7th 180 Put 3.6k traded 1.53 elec live; stk ref 193.69, 27.7k OTD - looks bot
+INTC Jun 100 Call 1,459x traded 4.00 elec live; stk ref 65.68 - looks bot
+INTC Jun 100 Call 1,034x traded 3.95 elec live; stk ref 65.65 - looks sold
+INTC Jun 100 Call 1,127x traded 4.05 elec live; stk ref 65.69 - looks bot
+INTC Jun 100 Call 5,972x traded 4.05 elec live; stk ref 65.69 - looks bot
 
-NVDA Aug7th 180 Put OI Change: 61342 / Volume = 77422
+INTC Jun 100 Call OI Change: 18909 / Volume = 25777
 ---------------------------------
-NVDA Oct 180 Put 3k traded 8.94 vs 194.26 stk 31d - looks bot
+INTC Apr 65 Put 2k traded 8.75 vs 65.96 stk 37d - looks sold
+INTC Apr 65 Put 2.1k traded 9.20 vs 64.98 stk 42d - looks sold
+INTC Apr 65 Put 1k traded 8.71 vs 65.83 stk 39d - looks sold
+INTC Apr 65 Put 4.7k traded 8.75 vs 65.73 stk 40d - looks sold
+INTC Apr 65 Put 2.1k traded 9.20 vs 64.98 stk 42d - looks sold
 
-NVDA Oct 180 Put OI Change: 3103 / Volume = 3659
+INTC Apr 65 Put OI Change: 12401 / Volume = 13427
 ---------------------------------
-NVDA Jun 120 Put 3k traded 4.22 vs 193.40 stk 8d - looks sold
+INTC Jan 50 Put 1k traded 1.21 elec live; stk ref 65.80 - looks sold
+INTC Jan 50 Put 1,711x traded 1.40 elec live; stk ref 64.92 - looks sold
 
-NVDA Jun 120 Put OI Change: 3029 / Volume = 3072
+INTC Jan 50 Put OI Change: -2159 / Volume = 11927
 ---------------------------------
-NVDA Aug7th 180 Put 1.1k traded 1.36 elec live; stk ref 194.81, 44.2k OTD - looks sold
+INTC Nov 50 Put 1,492x traded 0.34 elec live; stk ref 65.35 - looks sold
 
-NVDA Aug7th 180 Put OI Change: 61342 / Volume = 77422
+INTC Nov 50 Put OI Change: 13850 / Volume = 26552
 ---------------------------------
-NVDA Dec 220 Call 1k traded 11.90 vs 193.76 stk 38d - looks bot
+INTC Jun 50 Put 18k traded 3.90 elec live; stk ref 65.33 - looks sold
 
-NVDA Dec 220 Call OI Change: 666 / Volume = 1454
+INTC Jun 50 Put OI Change: 11691 / Volume = 12592
 ---------------------------------
-NVDA Feb 160 Put 2k traded 9.20 vs 194.00 stk 21d - looks sold
+INTC Feb 60 Put 4k traded 5.15 vs 65.61 stk 32d - looks sold
 
-NVDA Feb 160 Put OI Change: 2017 / Volume = 2113
+INTC Feb 60 Put OI Change: 5512 / Volume = 6824
 ---------------------------------
-NVDA Jun 150 Put 1.2k traded 10.30 vs 194.30 stk 19d - looks sold
+INTC Nov 125 Call 1,119x traded 0.04 elec live; stk ref 65.56 - looks bot
 
-NVDA Jun 150 Put OI Change: 919 / Volume = 1419
+INTC Nov 125 Call OI Change: 465 / Volume = 4664
 ---------------------------------
-NVDA Jun 170 Put 1.5k traded 17.07 (looks sold), Feb 180 Put 1.5k traded 16.12 (looks sold), elec live; stk ref 193.60
+INTC Jan 120 Put 1,081x traded 54.25 elec live; stk ref 65.84 - looks sold
+INTC Jan 120 Put 2,643x traded 54.55 elec live; stk ref 65.81 - looks sold
 
-NVDA Jun 170 Put OI Change: 41 / Volume = 1701
-NVDA Feb 180 Put OI Change: 1504 / Volume = 1514
+INTC Jan 120 Put OI Change: -4645 / Volume = 6135
 ---------------------------------
-NVDA Aug7th 180 Put 2k traded 1.54 elec live; stk ref 193.69, 56.3k OTD - looks sold
+INTC Apr 50 Put 2.5k traded 2.93 vs 65.86 stk 18d - looks sold
 
-NVDA Aug7th 180 Put OI Change: 61342 / Volume = 77422
+INTC Apr 50 Put OI Change: 2940 / Volume = 3197
 ---------------------------------
-NVDA Aug7th 180 Put 1.8k traded 1.59 elec live; stk ref 193.44 - looks sold
+INTC Jan29 60 Put 4k traded 14.35 vs 65.83 stk 20d - looks sold
 
-NVDA Aug7th 180 Put OI Change: 61342 / Volume = 77422
+INTC Jan29 60 Put OI Change: 5281 / Volume = 5316
 ---------------------------------
-NVDA Jul31st 190 Put 1k traded 1.60 (looks sold), Jul31st 180 Put 1k traded 0.33 (looks bot), elec live; stk ref 196.06
+INTC Dec 90 Put 2k traded 24.81 (looks sold), Dec 87.5 Put 2k traded 22.43 (looks bot), elec live; stk ref 65.53
 
-NVDA Jul31st 190 Put OI Change: 513 / Volume = 24632
-NVDA Jul31st 180 Put OI Change: 1242 / Volume = 4665
+INTC Dec 90 Put OI Change: -2047 / Volume = 3195
+INTC Dec 87.5 Put OI Change: 2032 / Volume = 2338
 ---------------------------------
-NVDA Oct 150 Put 2k traded 2.34 vs 196.11 stk 9d - looks bot
+INTC Dec 90 Call 2k traded 0.70 (traded mid), Dec 92.5 Call 2k traded 0.60 (looks bot), elec live; stk ref 65.62
 
-NVDA Oct 150 Put OI Change: 2082 / Volume = 2570
+INTC Dec 90 Call OI Change: 4640 / Volume = 12022
+INTC Dec 92.5 Call OI Change: -712 / Volume = 3189
 ---------------------------------
-NVDA Oct 220 Call 1k traded 7.67 (looks bot), Oct 230 Call 1k traded 5.17 (looks sold), elec live; stk ref 197.75
+INTC Mar 65 Put 2.6k traded 8.20 vs 65.78 stk 40d - looks sold
 
-NVDA Oct 220 Call OI Change: 1159 / Volume = 2053
-NVDA Oct 230 Call OI Change: 1194 / Volume = 1953
+INTC Mar 65 Put OI Change: 9123 / Volume = 11117
 ---------------------------------
-NVDA Sep 200 Call 2.5k traded 11.90 (looks bot), Aug 200 Call 2.5k traded 6.95 (looks sold), vs 198.80 stk 6d
+INTC Jan28 52.5 Put 1,650x traded 7.67 vs 65.83 stk 23d - looks sold
 
-NVDA Sep 200 Call OI Change: -386 / Volume = 8777
-NVDA Aug 200 Call OI Change: 4733 / Volume = 16977
+INTC Jan28 52.5 Put OI Change: 1667 / Volume = 2075
 ---------------------------------
-NVDA Jan 180 Put sold 2100 @ 13.65 vs 196.83 31d
+INTC Nov 95 Call 2,925x traded 0.18 elec live; stk ref 66.17 - looks bot
 
-NVDA Jan 180 Put OI Change: 2035 / Volume = 2253
+INTC Nov 95 Call OI Change: 4116 / Volume = 8668
 ---------------------------------
-NVDA Jul31st 202.50 Call 1500 traded 1.93 (looks sold), Jul 207.5 Call 1500 traded 0.78 (looks sold) live; stk ref 198.11
+INTC Dec27 50 Put 3.5k traded 6.20 vs 66.41 stk 21d - looks sold
 
-NVDA Jul31st 202.50 Call OI Change: 9578 / Volume = 30609
-NVDA Jul 207.5 Call OI Change: 3477 / Volume = 333526
+INTC Dec27 50 Put OI Change: 3634 / Volume = 4287
 ---------------------------------
-NVDA Sep 360 Call bot 2k up to 0.09 live; stk ref 198.30
+INTC Jun 100 Call 4.5k traded 4.00 (looks bot), Jun 125 Call 4.5k traded 1.90 (looks sold), live; stk ref 65.70
 
-NVDA Sep 360 Call OI Change: 1928 / Volume = 2001
+INTC Jun 100 Call OI Change: 18909 / Volume = 25777
+INTC Jun 125 Call OI Change: 2477 / Volume = 7150
 ---------------------------------
-NVDA Sep 360 Call 1k traded 0.08 elec live; stk ref 197.88 - looks bot
+INTC Oct30th 70 Put 10,975x traded 3.31 (looks bot), Feb 50 Put 10,975x traded 1.90 (looks sold), elec live; stk ref 66.92
 
-NVDA Sep 360 Call OI Change: 1928 / Volume = 2001
+INTC Feb 50 Put OI Change: 13109 / Volume = 13528
 ---------------------------------
-NVDA Jan 180 Put 2.1k traded 13.65 vs 196.83 stk 31d - looks sold
+INTC Jan 100 Call 2.5k traded 0.79 vs 66.42 stk 12d - looks sold
 
-NVDA Jan 180 Put OI Change: 2035 / Volume = 2253
+INTC Jan 100 Call OI Change: 3364 / Volume = 17680
 ---------------------------------
-NVDA Sep 195 Put 1.5k traded 11.26 vs 197.62 stk 41d - looks bot
+INTC Dec28 70 Put 1,650x traded 20.00 vs 66.48 stk 35d - looks sold
 
-NVDA Sep 195 Put OI Change: 64 / Volume = 3226
+INTC Dec28 70 Put OI Change: 1652 / Volume = 1703
 ---------------------------------
-NVDA Mar 170 Put 2k traded 12.80 (looks bot), Mar 270 Call 2k traded 8.11 (looks bot), live; stk ref 197.98
+INTC Mar 130 Call 1k traded 0.74 elec live; stk ref 66.47 - looks bot
 
-NVDA Mar 170 Put OI Change: 203 / Volume = 2178
-NVDA Mar 270 Call OI Change: 212 / Volume = 2062
+INTC Mar 130 Call OI Change: 1025 / Volume = 4515
 ---------------------------------
-NVDA Mar 110 Put 1k traded 1.82 vs 197.00 stk 5d - looks sold
+INTC Jun 105/80 Put Spread 1k traded 20.75, vs 66.40 stk 24d - looks bot
 
-NVDA Mar 110 Put OI Change: 1114 / Volume = 1284
+INTC Jun 105 Put OI Change: 385 / Volume = 2665
+INTC Jun 80 Put OI Change: 1526 / Volume = 2421
 ---------------------------------
-NVDA Aug 215 Call 1.6k traded 2.30 live; stk ref 197.09 - looks bot
+INTC Mar 77.5 Put 1,250x traded 16.16 (looks bot), Dec 80 Put 1,250x traded 15.55 (looks bot), live; stk ref 65.97
 
-NVDA Aug 215 Call OI Change: 13611 / Volume = 26471
+INTC Mar 77.5 Put OI Change: 932 / Volume = 1829
+INTC Dec 80 Put OI Change: -875 / Volume = 6016
 ---------------------------------
-NVDA Jul31st 175 Put 5k traded 0.14 elec live; stk ref 196.92 - looks bot
+INTC Dec 70 Call 2.5k traded 4.45 elec live; stk ref 66.50 - looks bot
 
-NVDA Jul31st 175 Put OI Change: 5384 / Volume = 6491
+INTC Dec 70 Call OI Change: 279 / Volume = 17771
 ---------------------------------
-NVDA Nov 135 Put 1,250x traded 1.95 vs 197.01 stk 7d - looks sold
+INTC Dec28 65 Put 1.2k traded 16.83 vs 67.06 stk 31d - looks bot
 
-NVDA Nov 135 Put OI Change: 1250 / Volume = 1305
+INTC Dec28 65 Put OI Change: 2664 / Volume = 3481
 ---------------------------------
-NVDA Sep 290 Call 1k traded 0.28 elec live; stk ref 197.68 - traded mid
+INTC Jan 65 Put 1,941x traded 5.80 elec live; stk ref 66.26 - looks sold
 
-NVDA Sep 290 Call OI Change: -83 / Volume = 1154
+INTC Jan 65 Put OI Change: 4701 / Volume = 8301
 ---------------------------------
-NVDA Aug 215 Call 3.2k traded 2.39 live; stk ref 197.51 - looks bot
+INTC Jun 87.5 Call 1,250x traded 6.15 elec live; stk ref 66.11 - looks bot
 
-NVDA Aug 215 Call OI Change: 13611 / Volume = 26471
+INTC Jun 87.5 Call OI Change: 1233 / Volume = 1307
 ---------------------------------
-NVDA Sep4th 195 Call 1k traded 13.30 elec live; stk ref 197.42 - looks sold
+INTC Jun 100 Put 1.5k traded 36.15 (looks bot), Jan28 60 Put 1.5k traded 11.12 (looks bot), elec live; stk ref 66.08
 
-NVDA Sep4th 195 Call OI Change: 1144 / Volume = 1257
+INTC Jun 100 Put OI Change: -1476 / Volume = 1836
+INTC Jan28 60 Put OI Change: 4301 / Volume = 6122
 ---------------------------------
-NVDA Aug 215 Call 4k traded 2.31 live; stk ref 197.16 - looks bot
+INTC Feb 40 Put 2,047x traded 0.65 (looks sold), Jan 40 Put 2,047x traded 0.32 (looks sold), elec live; stk ref 65.81
 
-NVDA Aug 215 Call OI Change: 13611 / Volume = 26471
+INTC Feb 40 Put OI Change: 2806 / Volume = 3063
+INTC Jan 40 Put OI Change: 2200 / Volume = 8506
 ---------------------------------
-NVDA Mar 145 Put 2k traded 6.15 vs 197.50 stk 14d - looks sold
+INTC Jan29 55 Put 2k traded 11.90 vs 66.15 stk 23d - looks sold
 
-NVDA Mar 145 Put OI Change: 2002 / Volume = 2003
+INTC Jan29 55 Put OI Change: 2240 / Volume = 2360
 ---------------------------------
-NVDA Jul31st 215 Call 1k traded 0.15 (looks bot), Jul31st 222.5 Call 2k traded 0.03 (looks sold), elec live; stk ref 197.68
+INTC Jan29/Jan28 150 Call Spread 1k traded 5.25, vs 65.65 stk 15d - looks sold
 
-NVDA Jul31st 215 Call OI Change: 258 / Volume = 25716
-NVDA Jul31st 222.5 Call OI Change: -2143 / Volume = 12856
+INTC Jan29 150 Call OI Change: 1009 / Volume = 1321
+INTC Jan28 150 Call OI Change: 418 / Volume = 4688
 ---------------------------------
-NVDA Jul29th 202.5 Call 2.5k traded 0.39 elec live; stk ref 197.29 - looks bot
+INTC Mar 80 Call 2k traded 4.70 vs 65.00 stk 36d - looks sold
 
-NVDA Jul29th 202.5 Call OI Change: 10231 / Volume = 92482
+INTC Mar 80 Call OI Change: 2359 / Volume = 5618
 ---------------------------------
-NVDA Aug 215 Call 2k traded 2.40 elec live; stk ref 197.50 - traded mid
+INTC Apr 60 Put 3k traded 6.80 vs 64.60 stk 33d - looks sold
 
-NVDA Aug 215 Call OI Change: 13611 / Volume = 26471
+INTC Apr 60 Put OI Change: 4874 / Volume = 6223
 ---------------------------------
-SKHY Dec 140 Call 12,073x traded 32.50 (looks bot), Dec 210 Call 24,146x traded 16.45 (looks sold), vs 133.50 stk 181k shares
+INTC Feb 65 Put 1,434x traded 8.20 elec live; stk ref 64.27 - looks sold
+INTC Feb 65 Put 2.3k traded 8.20 vs 64.26 stk 44d - looks sold
 
-SKHY Dec 140 Call OI Change: 12122 / Volume = 12163
-SKHY Dec 210 Call OI Change: 24043 / Volume = 24204
+INTC Feb 65 Put OI Change: 3965 / Volume = 7951
 ---------------------------------
-SKHY Dec 220 Call 5k traded 14.50 vs 131.00 stk 34d - looks sold
+KLAC Dec 175 Put 1,378x traded 20.6033 elec live; stk ref 162.58 - looks sold
 
-SKHY Dec 220 Call OI Change: 4591 / Volume = 5216
+KLAC Dec 175 Put OI Change: -748 / Volume = 1503
 ---------------------------------
-SKHY Dec 95 Put 1.2k traded 13.50 vs 134.08 stk 20d - looks bot
+LRCX Dec 175 Put 4.5k traded 1.75 live; stk ref 237.30 - looks sold
 
-SKHY Dec 95 Put OI Change: 1217 / Volume = 1217
+LRCX Dec 175 Put OI Change: 4404 / Volume = 4735
 ---------------------------------
-SKHY Aug7th 75 Put 10k traded 0.25 live; stk ref 132.63 - looks bot
+LRCX Dec 180 Put 5,904x traded 2.77 elec live; stk ref 234.37 - looks bot
 
-SKHY Aug7th 75 Put OI Change: 10217 / Volume = 10296
+LRCX Dec 180 Put OI Change: 6472 / Volume = 6641
 ---------------------------------
-SKHY Jul31st 140 Call 3k traded 4.93 (looks bot), Jul31st 155 Call 3k traded 1.65 (looks sold), elec live; stk ref 132.06
+MDT Dec 97.5 Put 1.3k traded 3.97 vs 96.96 stk 48d - looks bot
 
-SKHY Jul31st 140 Call OI Change: 7892 / Volume = 11351
-SKHY Jul31st 155 Call OI Change: 5062 / Volume = 11246
+MDT Dec 97.5 Put OI Change: 1378 / Volume = 1413
 ---------------------------------
-SNDK Jan 1200 Put 1k traded 406.60 (looks sold), Jan 1000 Put 1k traded 285.60 (looks bot), live; stk ref 1,079.89
+META Dec 630 Call 2k traded 30.80 vs 618.46 stk 50d - looks sold
 
-SNDK Jan 1200 Put OI Change: -675 / Volume = 1042
-SNDK Jan 1000 Put OI Change: 725 / Volume = 1184
+META Dec 630 Call OI Change: 1555 / Volume = 2490
 ---------------------------------
-SNDK Flex:
+META Dec 600 Put 1k traded 21.80 vs 625.42 stk 35d - looks sold
 
+META Dec 600 Put OI Change: 1416 / Volume = 1999
 ---------------------------------
-SNDK Jun 1020 Call 2.5k traded 498.00 vs 1,116.57 stk 74d - looks sold
+MRVL Nov 250 Call 1k traded 1.70 vs 200.17 stk 12d - looks bot
 
-SNDK Jun 1020 Call OI Change: 2275 / Volume = 2505
+MRVL Nov 250 Call OI Change: 1815 / Volume = 3479
 ---------------------------------
-SNOW Mar 180 Put 2,795x traded 14.30 elec live; stk ref 276.10 - looks bot
+MRVL Mar 140 Put 1.8k traded 6.65 vs 198.48 stk 13d - looks sold
 
-SNOW Mar 180 Put OI Change: -2495 / Volume = 3484
+MRVL Mar 140 Put OI Change: 2649 / Volume = 3001
 ---------------------------------
-TMUS Aug 195 Call 2k traded 2.95 vs 185.45 stk 30d - looks sold
+MRVL Apr 210 Put 1k traded 38.05 vs 199.24 stk 46d - looks sold
 
-TMUS Aug 195 Call OI Change: 1955 / Volume = 2670
+MRVL Apr 210 Put OI Change: 994 / Volume = 1038
 ---------------------------------
-WIX Aug 55 Put 1k traded 4.00 live; stk ref 57.95 - looks sold
+MRVL Nov 200 Put 3k traded 14.54 vs 198.03 stk 49d - looks bot
 
-WIX Aug 55 Put OI Change: 962 / Volume = 1005
+MRVL Nov 200 Put OI Change: 2055 / Volume = 5079
 ---------------------------------
-WULF Sep 20 Put 3k traded 4.85 live; stk ref 16.42 - looks sold
+MRVL Jan 170 Put 1,312x traded 12.16 (looks sold), Dec 175 Put 1,312x traded 11.36 (looks bot), live; stk ref 193.03
 
-WULF Sep 20 Put OI Change: -2628 / Volume = 4201
+MRVL Jan 170 Put OI Change: 1318 / Volume = 1806
+MRVL Dec 175 Put OI Change: -416 / Volume = 1536
 ---------------------------------
-WULF Aug 15 Put 2,724x traded 1.29 elec live; stk ref 16.27 - looks bot
+MSFT Nov6th 540/570 Call Spread 2k traded 2.17, vs 522.61 stk 19d - looks sold
 
-WULF Aug 15 Put OI Change: -15233 / Volume = 29632
+MSFT Nov6th 540 Call OI Change: 1344 / Volume = 6282
+MSFT Nov6th 570 Call OI Change: 1498 / Volume = 2397
 ---------------------------------
-WULF Jan 34 Call 1k traded 1.17 elec live; stk ref 16.31 - looks bot
+MSFT Jan 575 Call 15k traded 8.70 vs 523.50 stk 378k shares - looks sold
 
-WULF Jan 34 Call OI Change: 1277 / Volume = 3015
+MSFT Jan 575 Call OI Change: 10 / Volume = 15211
 ---------------------------------
-WULF Aug7th 17 Put 5,201x traded 1.73 (looks sold), Aug7th 15.5 Put 5,201x traded 1.00 (looks bot), elec live; stk ref 16.37
+MSFT Nov 540 Call 1.5k traded 6.85 vs 522.10 stk 32d - looks bot
 
-WULF Aug7th 17 Put OI Change: 5060 / Volume = 5826
-WULF Aug7th 15.5 Put OI Change: 5212 / Volume = 5272
+MSFT Nov 540 Call OI Change: -395 / Volume = 2090
 ---------------------------------
-WULF Aug 15 Put 14k traded 1.28 (looks sold), Aug 14 Put 14k traded 0.90 (looks bot), elec live; stk ref 16.14
+MU Jan 650 Put 1,055x traded 13.20 live; stk ref 887.08 - looks sold
 
-WULF Aug 15 Put OI Change: -15233 / Volume = 29632
-WULF Aug 14 Put OI Change: 12809 / Volume = 15538
+MU Jan 650 Put OI Change: 1652 / Volume = 2276
 ---------------------------------
-WULF:
-Aug 18 Call 10k traded 1.27 - looks bot
-Aug 19 Call 5k traded 0.96 - traded mid
-Aug 23 Call 10k traded 0.29 - traded mid
-Aug 25 Call 5k traded 0.17 - looks bot
-live; stk ref 16.25
+MU Nov6th 500 Put 5k traded 0.17 live; stk ref 892.69 - looks sold
 
-WULF Aug 18 Call OI Change: 11027 / Volume = 11674
-WULF Aug 19 Call OI Change: -3517 / Volume = 5635
-WULF Aug 23 Call OI Change: 9830 / Volume = 11173
-WULF Aug 25 Call OI Change: -3959 / Volume = 7206
+MU Nov6th 500 Put OI Change: 5414 / Volume = 5723
 ---------------------------------
-WULF Jan 18 Call 2.5k traded 4.07 (looks sold), Jan 30 Call 5k traded 1.61 (traded mid), live; stk ref 16.57
+MU Dec 1020 Call 3.5k traded 25.20 (looks bot), Dec 1200 Call 3.5k traded 6.05 (looks bot), live; stk ref 875.94
 
-WULF Jan 18 Call OI Change: 5017 / Volume = 5046
-WULF Jan 30 Call OI Change: 8426 / Volume = 10287
+MU Dec 1020 Call OI Change: 3156 / Volume = 3997
+MU Dec 1200 Call OI Change: 2425 / Volume = 5361
 ---------------------------------
-WULF Jan 18 Call 2.5k traded 4.10 (traded mid), Jan 30 Call 5k traded 1.61 (looks sold), live; stk ref 16.62
+NFLX Jan29 45 Put 2.5k traded 4.00 vs 62.50 stk 16d - looks sold
+NFLX Jan29 45 Put 2.5k traded 4.00 vs 62.50 stk 16d - looks sold
 
-WULF Jan 18 Call OI Change: 5017 / Volume = 5046
-WULF Jan 30 Call OI Change: 8426 / Volume = 10287
+NFLX Jan29 45 Put OI Change: 5001 / Volume = 5001
 ---------------------------------
-WULF Dec 20 Call 3,750x traded 3.14 (looks bot), Dec 29 Call 7.5k traded 1.47 (looks sold), elec live; stk ref 16.52
+NOK Nov27th 7.5 Put 3,092x traded 0.10 elec live; stk ref 8.59 - looks sold
 
-WULF Dec 20 Call OI Change: 3802 / Volume = 3854
-WULF Dec 29 Call OI Change: 7560 / Volume = 7560
+NOK Nov27th 7.5 Put OI Change: 5367 / Volume = 6135
 ---------------------------------
-WULF:
-Sep 12 Put 1k traded 0.77 - traded mid
-Sep 14 Put 1k traded 1.40 - traded mid
-Sep 16 Put 1k traded 2.32 - looks sold
-Sep 19 Put 1k traded 4.10 - looks sold
-elec live; stk ref 16.64
-RAFAEL FERNANDES
+NOK Jun 10 Call 1,240x traded 1.09 elec live; stk ref 8.61 - looks bot
 
-WULF Sep 12 Put OI Change: 3118 / Volume = 3232
-WULF Sep 14 Put OI Change: -746 / Volume = 1763
-WULF Sep 16 Put OI Change: 3062 / Volume = 3455
-WULF Sep 19 Put OI Change: -737 / Volume = 1840
+NOK Jun 10 Call OI Change: 59 / Volume = 2507
 ---------------------------------
-WULF Dec 20 Put 12.5k traded 6.30 vs 16.68 stk 48d - looks bot
+NOK Nov6th 8.5 Call 1,395x traded 0.34 elec live; stk ref 8.60 - looks bot
 
-WULF Dec 20 Put OI Change: 7 / Volume = 12606
+NOK Nov6th 8.5 Call OI Change: 2169 / Volume = 3630
 ---------------------------------
-WULF Sep 17 Put 5,940x traded 2.88 (looks sold), Aug 15 Put 5,940x traded 1.20 (looks bot), elec live; stk ref 16.54
+NOK Jan 9 Put 1,287x traded 1.03 elec live; stk ref 8.57 - looks sold
 
-WULF Sep 17 Put OI Change: 5943 / Volume = 7033
-WULF Aug 15 Put OI Change: -15233 / Volume = 29632
+NOK Jan 9 Put OI Change: 34 / Volume = 1440
 ---------------------------------
-WULF Apr 17 Put 2,990x traded 5.40 (looks bot), Jan 18 Put 2,990x traded 5.28 (looks sold), elec live; stk ref 16.51
+NOK Dec 8 Put 1,357x traded 0.42 elec live; stk ref 8.52 - looks sold
 
-WULF Apr 17 Put OI Change: 3000 / Volume = 3000
-WULF Jan 18 Put OI Change: -3007 / Volume = 3043
+NOK Dec 8 Put OI Change: 431 / Volume = 2044
+---------------------------------
+NOW Jan28 120 Put 1k traded 28.35 vs 108.49 stk 44d - looks bot
+
+NOW Jan28 120 Put OI Change: -189 / Volume = 1034
+---------------------------------
+NOW Jan28 85 Put 1,250x traded 10.55 vs 108.50 stk 22d - looks bot
+
+NOW Jan28 85 Put OI Change: 647 / Volume = 1260
+---------------------------------
+NOW Dec28 85 Put 2.5k traded 15.43 vs 106.06 stk 23d - looks sold
+
+NOW Dec28 85 Put OI Change: 2502 / Volume = 2502
+---------------------------------
+NOW Nov 105 Call 4,031x traded 5.50 (traded mid), Nov 105 Put 4,031x traded 4.80 (traded mid), live; stk ref 105.43
+
+NOW Nov 105 Call OI Change: 4211 / Volume = 5469
+NOW Nov 105 Put OI Change: 6209 / Volume = 9110
+---------------------------------
+NOW Dec 80 Put 13.7k traded 0.82 elec live; stk ref 103.78 - looks sold
+
+NOW Dec 80 Put OI Change: 13780 / Volume = 13881
+---------------------------------
+NVDA Nov 230 Call 1,201x traded 2.14 elec live; stk ref 208.96 - looks sold
+
+NVDA Nov 230 Call OI Change: -23452 / Volume = 87287
+---------------------------------
+NVDA Jan 165 Put 1,250x traded 2.46 elec live; stk ref 206.89 - looks sold
+
+NVDA Jan 165 Put OI Change: 1364 / Volume = 2255
+---------------------------------
+NVDA Nov6th 95 Put 1,740x traded 0.01 elec live; stk ref 206.99 - looks bot
+
+NVDA Nov6th 95 Put OI Change: 12153 / Volume = 12453
+---------------------------------
+NVDA Nov2nd 207.5 Call 1k traded 1.77 (looks bot), Oct30th 207.5 Call 1k traded 0.76 (looks sold), elec live; stk ref 206.39
+
+NVDA Nov2nd 207.5 Call OI Change: 6058 / Volume = 45453
+---------------------------------
+NVDA:
+Nov 220 Call 1k traded 4.00 - traded mid
+Nov 200 Call 1k traded 13.15 - looks bot
+Nov13th 220 Call 1k traded 1.58 - traded mid
+Nov13th 200 Call 1k traded 10.28 - looks bot
+elec live; stk ref 206.49
+
+NVDA Nov 220 Call OI Change: 3367 / Volume = 17361
+NVDA Nov 200 Call OI Change: 1270 / Volume = 3801
+NVDA Nov13th 220 Call OI Change: 936 / Volume = 10086
+NVDA Nov13th 200 Call OI Change: 1259 / Volume = 1852
+---------------------------------
+NVDA Nov13th 120 Put 1,250x traded 0.06 elec live; stk ref 206.99 - looks bot
+NVDA Nov13th 120 Put 1,250x traded 0.06 elec live; stk ref 206.99 - looks bot
+
+NVDA Nov13th 120 Put OI Change: 2405 / Volume = 2590
+---------------------------------
+NVDA Jan 150 Put 25.2k traded 1.2277 (looks sold), Jan 100 Put 37.8k traded 0.21 (looks sold), live; stk ref 206.47
+
+NVDA Jan 150 Put OI Change: -6933 / Volume = 26406
+NVDA Jan 100 Put OI Change: -17053 / Volume = 41181
+---------------------------------
+NVDA Jan 310 Call 1k traded 0.25 elec live; stk ref 206.29 - looks bot
+
+NVDA Jan 310 Call OI Change: 2661 / Volume = 3097
+---------------------------------
+NVDA Jun 205 Put 2k traded 22.45 vs 206.70 stk 41d - looks sold
+
+NVDA Jun 205 Put OI Change: 1070 / Volume = 2152
+---------------------------------
+NVDA Nov6th 212.5 Call 5k traded 1.95 (looks sold), Nov6th 220 Call 5k traded 0.51 (traded mid), elec live; stk ref 206.59
+
+NVDA Nov6th 212.5 Call OI Change: 33803 / Volume = 48184
+NVDA Nov6th 220 Call OI Change: 35878 / Volume = 48941
+---------------------------------
+NVDA Nov 205 Put 4k traded 9.11 vs 205.28 stk 46d - looks bot
+
+NVDA Nov 205 Put OI Change: 620 / Volume = 10697
+---------------------------------
+NVDA Nov 210 Call 1.6k traded 7.20 live; stk ref 204.80 - looks bot
+
+NVDA Nov 210 Call OI Change: 4891 / Volume = 14728
+---------------------------------
+NVDA Jun 200 Put 1k traded 20.85 (looks sold), Dec4th 205 Put 1k traded 10.67 (looks bot), live; stk ref 204.72
+
+NVDA Jun 200 Put OI Change: 1269 / Volume = 1977
+NVDA Dec4th 205 Put OI Change: -158 / Volume = 1322
+---------------------------------
+NVDA:
+Jun 220 Call 1k traded 21.16 - looks bot
+Jun 190 Put 2k traded 17.34 - looks sold
+Jun 215 Put 1k traded 29.83 - looks bot
+elec live; stk ref 203.26
+
+NVDA Jun 220 Call OI Change: 129 / Volume = 1853
+NVDA Jun 190 Put OI Change: 603 / Volume = 3604
+NVDA Jun 215 Put OI Change: 721 / Volume = 1055
+---------------------------------
+NVDA:
+Nov 215 Call 35k traded 4.58 - looks sold
+Nov 230 Call 70k traded 1.49 - traded mid
+Nov 237.5 Call 35k traded 0.81 - looks sold
+Nov 260 Call 70k traded 0.18 - traded mid
+live; stk ref 201.79
+
+NVDA Nov 215 Call OI Change: 38227 / Volume = 44425
+NVDA Nov 230 Call OI Change: -23452 / Volume = 87287
+NVDA Nov 237.5 Call OI Change: 35060 / Volume = 39357
+NVDA Nov 260 Call OI Change: -24801 / Volume = 72721
+---------------------------------
+NVDA Nov 232.5 Call 20k traded 1.30 vs 203.40 stk 10d - looks sold
+
+NVDA Nov 232.5 Call OI Change: 19962 / Volume = 21394
+---------------------------------
+SKHY:
+Nov6th 162.5 Call 2,412x traded 1.78 - traded mid
+Nov6th 157.5 Call 2,412x traded 3.03 - looks bot
+Oct30th 165 Call 2,412x traded 0.01 - looks bot
+Oct30th 162.5 Call 2,412x traded 0.01 - looks sold
+elec live; stk ref 150.56
+
+SKHY Nov6th 162.5 Call OI Change: 2516 / Volume = 3258
+SKHY Nov6th 157.5 Call OI Change: 2706 / Volume = 2945
+---------------------------------
+SKHY Jan 100 Put 7.3k traded 1.465 live; stk ref 150.79 - looks sold
+SKHY Jan 100 Put 1,850x traded 1.46 elec live; stk ref 150.85 - looks sold
+
+SKHY Jan 100 Put OI Change: 10317 / Volume = 11179
+---------------------------------
+SNDK Nov27th 1270 Call 1,528x traded 60.00 elec live; stk ref 1,168.96 - looks bot
+
+SNDK Nov27th 1270 Call OI Change: 2027 / Volume = 2073
+---------------------------------
+SNDK Nov 1150 Put 4x traded 90.01 elec live; stk ref 1,144.41 - looks sold
+SNDK Nov 1150 Put 1k traded 91.90 elec live; stk ref 1,142.00 - looks sold
+
+SNDK Nov 1150 Put OI Change: 980 / Volume = 1321
+---------------------------------
+SOXX nov6th 360 Put bot 32k for 0.27 live; stk ref 467.01 - no OI
+
+SOXX nov6th 360 Put OI Change: 38011 / Volume = 38031
+---------------------------------
+SOXX Jan 455 Put 1k traded 31.00 vs 467.00 stk 40d - looks bot
+
+SOXX Jan 455 Put OI Change: 633 / Volume = 1397
+---------------------------------
+SPCX Nov4th 125 Put 1,279x traded 0.43 elec live; stk ref 136.92 - looks bot
+
+SPCX Nov4th 125 Put OI Change: 3504 / Volume = 7708
+---------------------------------
+SPCX Jun28 115 Put 1,430x traded 19.15 vs 138.05 stk 23d - looks sold
+
+SPCX Jun28 115 Put OI Change: 424 / Volume = 2331
+---------------------------------
+SPCX Nov 125 Put 2,520x traded 2.12 elec live; stk ref 139.47 - looks sold
+
+SPCX Nov 125 Put OI Change: -1399 / Volume = 8474
+---------------------------------
+SPCX Nov6th 95 Put 1k traded 0.04 elec live; stk ref 139.35 - looks bot
+
+SPCX Nov6th 95 Put OI Change: 1237 / Volume = 1421
+---------------------------------
+SPCX Dec28 115 Put 1,450x traded 22.25 vs 138.05 stk 23d - looks sold
+
+SPCX Dec28 115 Put OI Change: 2056 / Volume = 2060
+---------------------------------
+STX Nov 662.5 Call 1,980x traded 32.85 (looks sold), Nov 665 Call 1,980x traded 31.86 (looks bot), elec live; stk ref 632.06
+
+STX Nov 662.5 Call OI Change: 2040 / Volume = 2050
+STX Nov 665 Call OI Change: -1974 / Volume = 2037
+---------------------------------
+TSLA Nov 400 Call 5,441x traded 14.20 elec live; stk ref 396.75 - looks bot
+
+TSLA Nov 400 Call OI Change: 6705 / Volume = 14992
+---------------------------------
+TSLA Nov 230 Put 1.5k traded 0.15 elec live; stk ref 397.37 - looks bot
+
+TSLA Nov 230 Put OI Change: 1511 / Volume = 1991
+---------------------------------
+TSLA Dec 290 Put 1,036x traded 1.34 elec live; stk ref 396.36 - looks sold
+
+TSLA Dec 290 Put OI Change: -677 / Volume = 2612
+---------------------------------
+TSLA Nov27th 350 Put 1,126x traded 2.92 elec live; stk ref 402.12 - looks sold
+
+TSLA Nov27th 350 Put OI Change: -359 / Volume = 3047
+---------------------------------
+TSLA Nov6th 220 Put 8k traded 0.03 live; stk ref 401.72 - traded mid
+
+TSLA Nov6th 220 Put OI Change: 14533 / Volume = 15554
+---------------------------------
+TSLA Mar 280 Put 1k traded 5.20 vs 400.76 stk 8d - looks bot
+
+TSLA Mar 280 Put OI Change: -780 / Volume = 1107
+---------------------------------
+TSM Jan 380 Call 5k traded 47.90 elec live; stk ref 412.75 - looks sold
+
+TSM Jan 380 Call OI Change: -4976 / Volume = 5068
+---------------------------------
+WULF Nov 11 Put 7.5k traded 0.95 (traded mid), Nov 10 Put 7.5k traded 0.55 (looks bot), elec live; stk ref 11.58
+WULF Nov 11 Put 5k traded 0.96 (traded mid), Nov 10 Put 5k traded 0.55 (looks bot), elec live; stk ref 11.55
+
+WULF Nov 11 Put OI Change: -11945 / Volume = 13529
+WULF Nov 10 Put OI Change: 13654 / Volume = 15548
+---------------------------------
+WULF Nov 10 Put 1,383x traded 0.42 elec live; stk ref 12.04 - looks sold
+
+WULF Nov 10 Put OI Change: 13654 / Volume = 15548
+---------------------------------
+WULF Nov 9 Put 2.5k traded 0.22 elec live; stk ref 12.01 - traded mid
+
+WULF Nov 9 Put OI Change: -2502 / Volume = 2568
+---------------------------------
+WULF Dec 10 Put 2,226x traded 0.81 (looks bot), Dec 16 Call 2,226x traded 0.68 (traded mid), live; stk ref 12.10
+
+WULF Dec 10 Put OI Change: 3538 / Volume = 6229
+WULF Dec 16 Call OI Change: 2354 / Volume = 2960
+---------------------------------
+WULF Apr 18 Call 2,995x traded 1.28 elec live; stk ref 11.55 - looks sold
+
+WULF Apr 18 Call OI Change: 3045 / Volume = 3062
 ---------------------------------

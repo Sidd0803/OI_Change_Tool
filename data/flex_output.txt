@@ -1,14 +1,26 @@
 Color - BE Flex:
 
-07/31/2026 197.51 Amer PM Put 14,000x traded 1.91 - looks bot
+07/31/2026 197.51 Amer PM Put 2,500x traded 6.05 - looks sold
 
-BE Jul31st 197.51 Amer PM Put OI Change: 0
+BE Jul31st 197.51 Amer PM Put OI Change: -1052
 ---------------------------------
 Color - MU Flex:
 
-07/31/2026 850.01 Amer PM Put 1,050x traded 14.77 - looks sold
-07/31/2026 850.01 Amer PM Put 1,050x traded 14.46 - looks sold
+08/11/2026 700.00 Euro PM Put 27,000x traded 9.65
+08/11/2026 880.00 Euro PM Call 2,800x traded 62.95
+08/11/2026 880.00 Euro PM Put 2,800x traded 63.15
 
-MU Jul31st 850.01 Amer PM Put OI Change: -2100
-MU Jul31st 850.01 Amer PM Put OI Change: -2100
+MU Aug11th 700 Euro PM Put OI Change: 54000
+MU Aug11th 880 Euro PM Call OI Change: 5600
+MU Aug11th 880 Euro PM Put OI Change: 5600
+---------------------------------
+Color - SNDK Flex:
+
+08/10/2026 1000.00 Euro PM Put 7,000x traded 35.00
+08/10/2026 1270.00 Euro PM Put 1,125x traded 135.85
+08/10/2026 1270.00 Euro PM Call 1,125x traded 135.60
+
+SNDK Aug10th 1000 Euro PM Put OI Change: 14000
+SNDK Aug10th 1270 Euro PM Put OI Change: 2250
+SNDK Aug10th 1270 Euro PM Call OI Change: 2250
 ---------------------------------
