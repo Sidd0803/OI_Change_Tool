@@ -5,7 +5,7 @@ WallachBeth Trade Recap HTML Generator
 Parses a plain-text trade recap file and outputs a branded HTML table.
 
 Usage:
-    python generate_trade_recap_v2.py <input.txt> [output.html]
+    python generate_trade_recap.py <input.txt> [output.html]
 
 Arguments:
     input.txt     Path to the trade recap text file
@@ -16,6 +16,7 @@ Expected input format:
     ———————————
     Color - <trade description text>
     <TICKER> <leg> OI Change: <+/-value>
+    Color - <another fill of the same structure>   (optional, more lines)
     <TICKER> <leg> OI Change: <+/-value>   (optional second leg)
     Volume: <value>
     ———————————
@@ -24,6 +25,8 @@ Expected input format:
 Notes:
   - Trade description is kept verbatim (minus "Color - " prefix)
   - Volume line is optional per block
+  - Every Color line in a block becomes its own row carrying the block's
+    OI change(s) and volume (consolidate.py groups repeat prints this way)
   - OI change values are color coded green/red
   - Trade volume (from "Color -" line) and Volume line value are both bolded
 """
@@ -106,21 +109,23 @@ def parse_file(path):
     with open(path, encoding="utf-8") as f:
         lines = [l.rstrip('\n') for l in f]
 
-    date_str      = ""
-    trades        = []
-    current_trade = None
-    current_oi    = []
-    current_vol   = None
+    date_str    = ""
+    trades      = []
+    # One block = the trade lines up to the next separator. consolidate.py
+    # groups prints of the same structure (e.g. two fills at different
+    # prices) under one shared set of OI Change lines + one Volume line, so
+    # every trade line in the block gets those same figures.
+    block_descs = []
+    block_oi    = []
+    block_vol   = None
 
     def flush():
-        nonlocal current_trade, current_oi, current_vol
-        if current_trade:
-            current_trade["oi"]     = current_oi
-            current_trade["volume"] = current_vol
-            trades.append(current_trade)
-        current_trade = None
-        current_oi    = []
-        current_vol   = None
+        nonlocal block_descs, block_oi, block_vol
+        for desc in block_descs:
+            trades.append({"desc": desc, "oi": list(block_oi), "volume": block_vol})
+        block_descs = []
+        block_oi    = []
+        block_vol   = None
 
     for line in lines:
         s = line.strip()
@@ -137,22 +142,22 @@ def parse_file(path):
         # Volume line
         vol = parse_volume_line(s)
         if vol is not None:
-            current_vol = vol
+            block_vol = vol
             continue
 
         # OI change line
         oi_label, oi_value = parse_oi_line(s)
         if oi_label:
-            current_oi.append((oi_label, oi_value))
+            block_oi.append((oi_label, oi_value))
             continue
 
-        # Trade line
+        # Trade line. A trade line after the block's OI/Volume lines starts a
+        # new block even without a separator in between.
         if re.match(r'color\s*-', s, re.IGNORECASE):
-            flush()
+            if block_oi or block_vol is not None:
+                flush()
             desc = re.sub(r'^color\s*-\s*', '', s, flags=re.IGNORECASE).strip()
-            current_trade = {"desc": desc}
-            current_oi    = []
-            current_vol   = None
+            block_descs.append(desc)
             continue
 
     flush()
